@@ -1,0 +1,7 @@
+data/
+outbox/
+.env
+config/sources.local.json
+__pycache__/
+*.pyc
+

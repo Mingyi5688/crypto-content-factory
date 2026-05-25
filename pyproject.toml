@@ -1,0 +1,10 @@
+[project]
+name = "crypto-content-factory"
+version = "0.1.0"
+description = "Crypto signal collection and original-content drafting MVP"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

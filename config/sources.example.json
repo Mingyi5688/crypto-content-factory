@@ -1,0 +1,46 @@
+{
+  "database_path": "data/content_factory.sqlite3",
+  "publishing": {
+    "binance": {
+      "enabled": true,
+      "dry_run": true,
+      "daily_limit": 20
+    },
+    "okx": {
+      "enabled": true,
+      "mode": "outbox",
+      "daily_limit": 20
+    }
+  },
+  "sources": {
+    "rss": [
+      "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "https://cointelegraph.com/rss"
+    ],
+    "reddit": [
+      {
+        "subreddit": "CryptoCurrency",
+        "sort": "hot",
+        "limit": 50
+      },
+      {
+        "subreddit": "Bitcoin",
+        "sort": "hot",
+        "limit": 50
+      }
+    ],
+    "x": [
+      {
+        "query": "(bitcoin OR ethereum OR solana OR airdrop OR ETF) lang:en -is:retweet -is:reply",
+        "limit": 100
+      }
+    ],
+    "youtube": [
+      {
+        "query": "crypto market analysis",
+        "limit": 25
+      }
+    ]
+  }
+}
+

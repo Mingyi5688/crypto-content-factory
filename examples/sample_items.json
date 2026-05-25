@@ -1,0 +1,33 @@
+[
+  {
+    "source": "sample",
+    "source_item_id": "sample-1",
+    "source_url": "https://example.com/btc-etf-flow",
+    "author": "Example Analyst",
+    "title": "Bitcoin ETF inflows accelerated while market volatility cooled",
+    "text": "Spot Bitcoin ETF inflows increased this week while implied volatility moved lower. Traders are watching whether this creates a more stable accumulation pattern.",
+    "published_at": "2026-05-25T01:00:00Z",
+    "metrics": {
+      "likes": 1200,
+      "comments": 88,
+      "shares": 240,
+      "views": 90000
+    }
+  },
+  {
+    "source": "sample",
+    "source_item_id": "sample-2",
+    "source_url": "https://example.com/solana-dex-volume",
+    "author": "Example Research",
+    "title": "Solana DEX volume rises as memecoin activity returns",
+    "text": "Solana decentralized exchange volume rebounded as on-chain trading activity picked up. Analysts are comparing the move with prior retail-led cycles.",
+    "published_at": "2026-05-25T02:30:00Z",
+    "metrics": {
+      "likes": 640,
+      "comments": 55,
+      "shares": 110,
+      "views": 42000
+    }
+  }
+]
+
